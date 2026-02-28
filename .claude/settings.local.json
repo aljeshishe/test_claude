@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:phaser.io)",
+      "WebFetch(domain:cdnjs.cloudflare.com)",
+      "WebFetch(domain:newdocs.phaser.io)",
+      "Bash(curl -s http://localhost:8787/main.js)",
+      "Bash(curl -s http://localhost:8787/systems/Constants.js)",
+      "Bash(curl -s \"http://localhost:8787/systems/TextureFactory.js\")",
+      "Bash(curl -s \"http://localhost:8787/entities/Player.js\")",
+      "Bash(curl \"http://localhost:8787/systems/TextureFactory.js\")"
+    ]
+  }
+}
